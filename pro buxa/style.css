@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0 20px 40px;
+    background:
+        radial-gradient(circle at top, rgba(96, 165, 250, 0.35), transparent 30%),
+        linear-gradient(135deg, #08162f 0%, #0f53e6 100%);
+    color: #f8fafc;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+header {
+    width: min(100%, 900px);
+    margin: 20px auto;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 18px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 12px 30px rgba(4, 20, 58, 0.25);
+}
+
+header a {
+    padding: 10px 18px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+header a:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    transform: translateY(-2px);
+}
+
+h1 {
+    margin: 40px 0 20px;
+    font-size: clamp(36px, 8vw, 64px);
+    letter-spacing: -2px;
+    text-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+body > img {
+    width: min(220px, 55vw);
+    height: min(220px, 55vw);
+    object-fit: cover;
+    border: 5px solid rgba(255, 255, 255, 0.85);
+    border-radius: 50%;
+    box-shadow: 0 18px 40px rgba(4, 20, 58, 0.45);
+}
+
+body > h2 {
+    max-width: 700px;
+    margin: 24px auto;
+    color: #dbeafe;
+    font-size: clamp(18px, 3vw, 24px);
+    font-weight: 500;
+}
+
+div {
+    width: min(100%, 700px);
+    margin: 30px auto 0;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.12);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 22px;
+    box-shadow: 0 18px 40px rgba(4, 20, 58, 0.25);
+}
+
+div h2 {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+div img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border: 3px solid white;
+    border-radius: 50%;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding-inline: 12px;
+    }
+
+    header {
+        flex-wrap: wrap;
+    }
+
+    header a {
+        flex: 1;
+        min-width: 100px;
+    }
+
+    div {
+        padding: 16px;
+    }
+}
